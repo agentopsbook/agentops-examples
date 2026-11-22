@@ -1,0 +1,24 @@
+[project]
+name = "agentopsbook-code"
+version = "1.0.0"
+description = "AgentOps 실습 코드"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3",
+    "langchain-core>=1.2",
+    "langchain-openai>=1.1",
+    "langgraph>=1.1",
+    "langsmith>=0.7",
+    "openai>=2.28",
+    "pydantic>=2.12",
+    "python-dotenv>=1.2",
+    "tiktoken>=0.12",
+    "tenacity>=9.1",
+    "httpx>=0.28",
+    "langgraph-checkpoint-postgres>=2.0",
+    "redis>=5.0",
+    "mlflow>=3.12.0",
+    "fastapi>=0.136.3",
+    "uvicorn[standard]>=0.48.0",
+]

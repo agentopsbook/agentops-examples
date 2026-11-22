@@ -1,0 +1,23 @@
+# 환경 변수 — API 키가 들어갑니다. 절대 커밋하지 마세요.
+.env
+examples/.env
+
+# 파이썬
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# 가상 환경
+.venv/
+venv/
+
+# 관측 플랫폼 로컬 기록
+mlruns/
+.langgraph_api/
+
+# 에디터 / OS
+.vscode/
+.idea/
+.DS_Store
